@@ -19,14 +19,14 @@ Exploit **Path Traversal** vulnerabilities in PortSwigger Web Security Academy l
 
 ### :mag: Part 1: PortSwigger Path Traversal Labs
 
-#### 1. Direct Path Traversal (`simplePathTraversal.jpg`)
+#### 1. Direct Path Traversal (`simplePathTraversal.png`)
 * **Target Parameter:** `GET /image?filename=...`
 * **Payload Used:** `../../../etc/passwd`
 * **Result:** Returned `HTTP/2 200 OK` (`2,410` bytes) exposing the contents of `/etc/passwd` (`root:x:0:0:...`, system accounts, and user entries such as `peter`, `carlos`, and `elmer`).
 
 *(Screenshot: Exploiting `GET /image?filename=../../../etc/passwd` in Burp Repeater to read `/etc/passwd`)*
 
-#### 2. Double URL-Encoded Traversal Bypass (`doubleEncodedPathTraversal.jpg`)
+#### 2. Double URL-Encoded Traversal Bypass (`doubleEncodedPathTraversal.png`)
 * **Target Parameter:** `GET /image?filename=...`
 * **Payload Used:** Double URL-encoded traversal path (`%252e%252e%252f` sequences targeting `/etc/passwd`), where `%25` decodes first to `%`, turning `%252e` into `%2e` (`.`) and `%252f` into `%2f` (`/`) before path resolution.
 * **Result:** Bypassed naive traversal filtering / single-decode checks and returned `HTTP/2 200 OK` (`2,410` bytes) with `/etc/passwd`.

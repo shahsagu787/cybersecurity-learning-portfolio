@@ -25,7 +25,7 @@ Inspecting community post traffic (`GET /community/api/v2/community/posts/Pi6Tkc
 * **Exposed `vehicleid`:** `f89b5f21-7829-45cb-a650-299a61090378`
 * **Exposed Author Details:** `"nickname": "Adam"`, `"email": "adam007@example.com"`
 
-![Enumerating Another User's Vehicle ID in crAPI](FindAnotherVehicleID.jpg)
+![Enumerating Another User's Vehicle ID in crAPI](FindAnotherVehicleID.png)
 
 #### Step 2: Exploiting BOLA in Burp Repeater
 
@@ -47,7 +47,7 @@ Sent a vehicle location request to **Burp Repeater** and queried Adam's `vehicle
 }
 ```
 
-![Exploiting BOLA to Access Another Vehicle's Location in Burp Repeater](GetAnotherCarLocation.jpg)
+![Exploiting BOLA to Access Another Vehicle's Location in Burp Repeater](GetAnotherCarLocation.png)
 
 ---
 

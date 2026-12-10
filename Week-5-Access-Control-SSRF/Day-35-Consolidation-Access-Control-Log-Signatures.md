@@ -19,7 +19,7 @@ Consolidate Week 5 web and API access control skills by solving two PortSwigger 
 
 ### :mag: Part 1: Unguided PortSwigger Access Control & IDOR Labs
 
-#### 1. User ID Controlled by Request Parameter (`changeIdToCarlos.jpg`)
+#### 1. User ID Controlled by Request Parameter (`changeIdToCarlos.png`)
 
 * **Vulnerable Endpoint:** `GET /my-account?id=carlos HTTP/2`
 
@@ -28,7 +28,7 @@ Consolidate Week 5 web and API access control skills by solving two PortSwigger 
   2. Sent `GET /my-account` to **Burp Repeater** and changed `id=wiener` to `id=carlos`.
   3. Because the backend failed to verify whether the active `session` cookie matched `id=carlos`, the server returned `HTTP/2 200 OK` exposing Carlos's account page and API key (`qvUUJfMIF0eDVnx8xblobV3XiqQuKT7d`).
 
-![Burp Repeater IDOR User ID Parameter Tampering](changeIdToCarlos.jpg)
+![Burp Repeater IDOR User ID Parameter Tampering](changeIdToCarlos.png)
 
 #### 2. Insecure Direct Object References — Chat Transcripts (`changeTranscriptTo1.png`)
 
@@ -64,17 +64,6 @@ grep -E '/api/orders/[0-9]+' ~/week5_sample_access.log
 | **Path Traversal Probing** | Literal `../` or encoded `%2e%2e%2f` / `%252e%252e%252f` strings targeting `/etc/passwd` in query parameters (`?file=`), often paired with CLI user-agents (`curl/8.5.0`). | `200` with unexpected file size (`2316` bytes) signals successful leakage; `400` / `403` bursts indicate filter evasion attempts. |
 | **IDOR / BOLA Enumeration** | Rapid requests from one IP (`192.168.1.50`) iterating sequentially through `/api/orders/1001`, `1002`, `1003`, `1004` within seconds. | Multiple `200` responses with varying payload sizes (`512`, `1840`, `620` bytes) mixed with `403` / `404` responses. |
 
----
-
-### :white_check_mark: Part 3: Master `README.md` Progress Update Snippet
-
-Paste or check off Week 5 in your root **`README.md`**:
-
-```markdown
-- [x] **Week 5 Completed:** Web & API Access Control, IDOR/BOLA, JSON Mass Assignment, SSRF, Path Traversal & Python IDOR Enumeration (`Week-5-Access-Control-SSRF/`)
-```
-
----
 
 ### :bulb: Week 5 Summary & Remediation Takeaway
 

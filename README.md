@@ -40,8 +40,20 @@ Welcome to my cybersecurity lab portfolio! I am documenting my 336-hour hands-on
   - **Day 27:** [Cybersecurity Certifications & KC7 Investigation Milestone](Week-4-Recon-and-Frameworks/Day-27-Certificates-Earned.md)
   - **Day 28:** [Phase 1 Python Security Toolkit](Week-4-Recon-and-Frameworks/Day-28-Phase1-Toolkit.py) & [Toolkit Documentation & Test Report](Week-4-Recon-and-Frameworks/Day-28-Phase1-Toolkit-README.md)
 
+## 🌐 Phase 2: Web & API Security (Weeks 5–8)
+
+- [x] **Week 5:** Broken Access Control, IDOR/BOLA, SSRF & Path Traversal (`/Week-5-Access-Control-SSRF`)
+  - **Day 29:** [Burp Suite Community Setup & HTTP Proxy Interception](Week-5-Access-Control-SSRF/Day-29-Burp-Suite-Setup.md)
+  - **Day 30:** [Broken Access Control: Horizontal Privilege Escalation & IDOR](Week-5-Access-Control-SSRF/Day-30-IDOR-Access-Control.md)
+  - **Day 31:** [API Authorization Flaws: BOLA, BFLA & Role Tampering](Week-5-Access-Control-SSRF/Day-31-API-BOLA-BFLA.md)
+  - **Day 32:** [Server-Side Request Forgery (SSRF) & Cloud Metadata](Week-5-Access-Control-SSRF/Day-32-SSRF-Attacks.md)
+  - **Day 33:** [Directory / Path Traversal](Week-5-Access-Control-SSRF/Day-33-Path-Traversal.md) & [Python IDOR Pattern Enumerator](Week-5-Access-Control-SSRF/Day-33-IDOR-Enumerator.py)
+  - **Day 34:** [Local Vulnerable API Lab: OWASP crAPI BOLA & Referer Access Control](Week-5-Access-Control-SSRF/Day-34-OWASP-crAPI-BOLA-Lab.md)
+  - **Day 35:** [Week 5 Consolidation: Access Control Labs & Web Access Log Signatures](Week-5-Access-Control-SSRF/Day-35-Consolidation-Access-Control-Log-Signatures.md)
+
 ## 🛠️ Tools Practiced
-* **Network & Recon:** Wireshark, Nmap, Netcat (`nc`), OpenSSL, `curl`, `nslookup`, Python (`socket`)
+* **Network & Recon:** Wireshark, Nmap, Netcat (`nc`), OpenSSL, `curl`, `nslookup`, `Test-NetConnection`, Python (`socket`)
+* **Web & API Security:** Burp Suite Community Edition (Proxy, Repeater, Intruder, Built-in Chromium), PortSwigger Web Security Academy, OWASP crAPI (Docker Compose), Python (`requests`)
 * **Windows Defense & Endpoint Forensics:** Sysinternals Process Explorer, Sysinternals Autoruns, Microsoft Sysmon (SwiftOnSecurity XML), Windows Event Viewer (`eventvwr.msc`), `auditpol`, Digital Signature Triage
-* **Linux & SIEM Threat Hunting:** Linux CLI (Bash, `cron`, `chmod`, `find`, `ss`, `git`), KC7 Cyber (Azure Data Explorer / KQL), PowerShell (`Get-FileHash`, `-EncodedCommand`)
+* **Linux & SIEM Threat Hunting:** Linux CLI (Bash, `cron`, `chmod`, `find`, `ss`, `git`, `grep`), KC7 Cyber (Azure Data Explorer / KQL), PowerShell (`Get-FileHash`, `-EncodedCommand`)
 * **Threat Intel & Decoding:** VirusTotal, GCHQ CyberChef, LOLBAS Project, Email Header Analysis (SPF/DKIM/DMARC), MITRE ATT&CK Matrix, Python (`base64` / `UTF-16LE` Decoding & Log Parsing)

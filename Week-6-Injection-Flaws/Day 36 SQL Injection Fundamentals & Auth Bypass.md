@@ -15,7 +15,7 @@ Understand how unescaped single quotes (`'`) break string-concatenated SQL queri
 
 ### :mag: Part 1: Before & After SQL Queries
 
-#### 1. `WHERE` Clause — Retrieving Hidden Data (`Lab1'OR1=1.jpg`)
+#### 1. `WHERE` Clause — Retrieving Hidden Data (`Lab1'OR1=1.png`)
 
 * **Before Injection (Intended Query):**
   ```sql

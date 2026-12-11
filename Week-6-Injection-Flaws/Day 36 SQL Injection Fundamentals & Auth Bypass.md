@@ -28,7 +28,7 @@ Understand how unescaped single quotes (`'`) break string-concatenated SQL queri
   ```
 
 * **What Happened:** Closing the string literal early with `'`, adding `OR 1=1` (always true), and commenting out the trailing filter (`AND released = 1`) with `--` caused the database to return hidden/unreleased items alongside standard results (`HTTP/2 200 OK`, `14,487` bytes, lab marked solved).
-
+  ![SQLiInBurp](Lab1OR1=1.png)
 *(Screenshot: Exploiting `GET /filter?category=' OR 1=1--` in Burp Repeater to retrieve hidden data and solve the `WHERE` clause SQLi lab)*
 
 #### 2. Authentication Bypass (`administrator'--`)
